@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Convert PDF Invoices to Excel (.xlsx) — Free, Private, No Upload</title>
+<meta name="description" content="Batch-convert PDF invoices and receipts into a clean Excel workbook with an Invoices sheet and a Summary sheet. Runs 100% in your browser. No upload, no account." />
+<link rel="canonical" href="https://mehmet-akiff.github.io/ledgerdrop/pdf-invoice-to-excel.html" />
+<meta property="og:title" content="Convert PDF Invoices to Excel (.xlsx) — Free, Private, No Upload" />
+<meta property="og:description" content="Batch-convert PDF invoices and receipts into a clean Excel workbook with an Invoices sheet and a Summary sheet. Runs 100% in your browser. No upload, no account." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://mehmet-akiff.github.io/ledgerdrop/pdf-invoice-to-excel.html" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is the PDF converted to Excel online or offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Offline. The conversion runs inside your browser with JavaScript. No file is uploaded anywhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to install anything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is a web page. Open it, drop files, and export the Excel file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I edit rows before exporting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every cell in the table is editable, and you can open the raw PDF text next to it to check a value."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+  header { border-bottom: 1px solid #e2e8f0; background: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-weight: 800; font-size: 18px; color: #0f172a; text-decoration: none; }
+  .brand span { color: #059669; }
+  .btn { display: inline-block; background: #059669; color: #fff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 10px; }
+  .btn:hover { background: #047857; }
+  .btn.dark { background: #0f172a; }
+  .btn.dark:hover { background: #059669; }
+  main { padding: 48px 0 32px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 12px; }
+  .lead { font-size: 18px; color: #475569; margin: 0 0 28px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 40px; }
+  section { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px 24px; margin-bottom: 16px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  section p { margin: 0; color: #334155; }
+  .faq { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .faq p { margin: 8px 0 0; color: #334155; }
+  .note { font-size: 13px; color: #64748b; margin-top: 24px; }
+  footer { border-top: 1px solid #e2e8f0; background: #fff; padding: 24px 0; font-size: 13px; color: #64748b; }
+  footer a { color: #334155; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./index.html">Ledger<span>Drop</span></a><a class="btn dark" href="./index.html">Open the tool</a></div></header>
+<main class="wrap">
+  <h1>Convert PDF invoices to Excel in seconds</h1>
+  <p class="lead">Drop a folder of PDF invoices, let LedgerDrop read each one locally, then export a tidy Excel workbook. Nothing is sent to a server, so you can turn off Wi-Fi after the page loads and it keeps working.</p>
+  <div class="cta-row">
+    <a class="btn" href="./index.html">Open LedgerDrop — free to try</a>
+    <a class="btn dark" href="./index.html#pricing">Pro: $19 one-time</a>
+  </div>
+  <section><h2>What the Excel export contains</h2><p>The first sheet, Invoices, lists one row per PDF with date, vendor, invoice number, currency, subtotal, tax, total, and an auto-assigned expense category. The second sheet, Summary, groups totals by currency and category so you can see monthly spend without building a pivot table.</p></section>
+<section><h2>Why local processing matters</h2><p>Invoices contain bank details, tax IDs, and client names. Cloud OCR tools ask you to upload those files and often charge a monthly fee. LedgerDrop parses the PDF text inside browser memory, so your documents never leave your device.</p></section>
+<section><h2>Handles messy real-world formats</h2><p>US format 1,234.56 and EU/TR format 1.234,56 are both parsed. Dates in ISO, US, and EU styles are normalized to YYYY-MM-DD. Supported currencies include USD, EUR, GBP, TRY, CAD, and AUD. A math check flags rows where subtotal plus tax does not match the total.</p></section>
+<section><h2>Free vs Pro</h2><p>You can process up to 5 PDFs per batch and export CSV or JSON for free. LedgerDrop Pro unlocks unlimited batches plus Excel (.xlsx), QuickBooks Online CSV, and Xero Bills CSV for a one-time $19.</p></section>
+  <h2 style="margin:32px 0 12px">Frequently asked questions</h2>
+  <details class="faq"><summary>Is the PDF converted to Excel online or offline?</summary><p>Offline. The conversion runs inside your browser with JavaScript. No file is uploaded anywhere.</p></details>
+<details class="faq"><summary>Do I need to install anything?</summary><p>No. It is a web page. Open it, drop files, and export the Excel file.</p></details>
+<details class="faq"><summary>Can I edit rows before exporting?</summary><p>Yes. Every cell in the table is editable, and you can open the raw PDF text next to it to check a value.</p></details>
+  <p class="note">LedgerDrop runs 100% in your browser. No uploads, no account, no tracking. Other tools: <a href="./pdf-invoice-to-excel.html">PDF invoice to Excel</a> · <a href="./pdf-invoice-to-quickbooks-csv.html">QuickBooks CSV</a> · <a href="./pdf-invoice-to-xero-csv.html">Xero CSV</a> · <a href="./batch-pdf-invoice-converter.html">batch converter</a>.</p>
+</main>
+<footer><div class="wrap">© 2026 LedgerDrop · 100% client-side PDF invoice extractor · <a href="./index.html">Home</a></div></footer>
+</body>
+</html>

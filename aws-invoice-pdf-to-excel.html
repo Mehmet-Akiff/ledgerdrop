@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AWS Invoice PDF to Excel or CSV — Free Local Converter</title>
+<meta name="description" content="Extract AWS invoice PDFs into a spreadsheet with date, invoice number, and total in USD. Local conversion, no upload, free for small batches." />
+<link rel="canonical" href="https://mehmet-akiff.github.io/ledgerdrop/aws-invoice-pdf-to-excel.html" />
+<meta property="og:title" content="AWS Invoice PDF to Excel or CSV — Free Local Converter" />
+<meta property="og:description" content="Extract AWS invoice PDFs into a spreadsheet with date, invoice number, and total in USD. Local conversion, no upload, free for small batches." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://mehmet-akiff.github.io/ledgerdrop/aws-invoice-pdf-to-excel.html" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does it support multi-page AWS invoices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The parser reads the full PDF text and looks for the totals block."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I mix AWS invoices with other vendor PDFs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Drop all PDFs together and the ledger will list every invoice with its own category."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+  header { border-bottom: 1px solid #e2e8f0; background: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-weight: 800; font-size: 18px; color: #0f172a; text-decoration: none; }
+  .brand span { color: #059669; }
+  .btn { display: inline-block; background: #059669; color: #fff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 10px; }
+  .btn:hover { background: #047857; }
+  .btn.dark { background: #0f172a; }
+  .btn.dark:hover { background: #059669; }
+  main { padding: 48px 0 32px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 12px; }
+  .lead { font-size: 18px; color: #475569; margin: 0 0 28px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 40px; }
+  section { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px 24px; margin-bottom: 16px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  section p { margin: 0; color: #334155; }
+  .faq { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .faq p { margin: 8px 0 0; color: #334155; }
+  .note { font-size: 13px; color: #64748b; margin-top: 24px; }
+  footer { border-top: 1px solid #e2e8f0; background: #fff; padding: 24px 0; font-size: 13px; color: #64748b; }
+  footer a { color: #334155; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./index.html">Ledger<span>Drop</span></a><a class="btn dark" href="./index.html">Open the tool</a></div></header>
+<main class="wrap">
+  <h1>Convert AWS invoice PDFs to Excel or CSV</h1>
+  <p class="lead">AWS invoices arrive as PDFs every month. LedgerDrop pulls the invoice number, date, and total into a spreadsheet row so you can track cloud spend without manual entry.</p>
+  <div class="cta-row">
+    <a class="btn" href="./index.html">Open LedgerDrop — free to try</a>
+    <a class="btn dark" href="./index.html#pricing">Pro: $19 one-time</a>
+  </div>
+  <section><h2>What it extracts from AWS invoices</h2><p>Invoice number, invoice date, currency (USD), subtotal, tax, and total. Use the inline editor to adjust a value or open the raw text panel to verify a line.</p></section>
+<section><h2>Categorize cloud spend automatically</h2><p>LedgerDrop assigns cloud and hosting invoices to the Cloud &amp; Hosting category. The Excel export includes a Summary sheet grouped by category and currency.</p></section>
+<section><h2>Avoid uploading billing data</h2><p>Cloud invoices show account numbers and usage details. Local processing keeps those details off third-party servers.</p></section>
+  <h2 style="margin:32px 0 12px">Frequently asked questions</h2>
+  <details class="faq"><summary>Does it support multi-page AWS invoices?</summary><p>Yes. The parser reads the full PDF text and looks for the totals block.</p></details>
+<details class="faq"><summary>Can I mix AWS invoices with other vendor PDFs?</summary><p>Yes. Drop all PDFs together and the ledger will list every invoice with its own category.</p></details>
+  <p class="note">LedgerDrop runs 100% in your browser. No uploads, no account, no tracking. Other tools: <a href="./pdf-invoice-to-excel.html">PDF invoice to Excel</a> · <a href="./pdf-invoice-to-quickbooks-csv.html">QuickBooks CSV</a> · <a href="./pdf-invoice-to-xero-csv.html">Xero CSV</a> · <a href="./batch-pdf-invoice-converter.html">batch converter</a>.</p>
+</main>
+<footer><div class="wrap">© 2026 LedgerDrop · 100% client-side PDF invoice extractor · <a href="./index.html">Home</a></div></footer>
+</body>
+</html>

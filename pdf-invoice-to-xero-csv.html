@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PDF Invoice to Xero Bills CSV — Browser-Only Converter</title>
+<meta name="description" content="Create a Xero Bills import CSV from PDF invoices without uploading them. Local in-browser extraction, inline review, one-time Pro license." />
+<link rel="canonical" href="https://mehmet-akiff.github.io/ledgerdrop/pdf-invoice-to-xero-csv.html" />
+<meta property="og:title" content="PDF Invoice to Xero Bills CSV — Browser-Only Converter" />
+<meta property="og:description" content="Create a Xero Bills import CSV from PDF invoices without uploading them. Local in-browser extraction, inline review, one-time Pro license." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://mehmet-akiff.github.io/ledgerdrop/pdf-invoice-to-xero-csv.html" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does it upload my invoices to a cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. All parsing happens in the browser tab."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Pro include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unlimited PDFs per batch, Excel (.xlsx) with a summary tab, QuickBooks CSV, and Xero CSV."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+  header { border-bottom: 1px solid #e2e8f0; background: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-weight: 800; font-size: 18px; color: #0f172a; text-decoration: none; }
+  .brand span { color: #059669; }
+  .btn { display: inline-block; background: #059669; color: #fff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 10px; }
+  .btn:hover { background: #047857; }
+  .btn.dark { background: #0f172a; }
+  .btn.dark:hover { background: #059669; }
+  main { padding: 48px 0 32px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 12px; }
+  .lead { font-size: 18px; color: #475569; margin: 0 0 28px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 40px; }
+  section { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 22px 24px; margin-bottom: 16px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  section p { margin: 0; color: #334155; }
+  .faq { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .faq p { margin: 8px 0 0; color: #334155; }
+  .note { font-size: 13px; color: #64748b; margin-top: 24px; }
+  footer { border-top: 1px solid #e2e8f0; background: #fff; padding: 24px 0; font-size: 13px; color: #64748b; }
+  footer a { color: #334155; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./index.html">Ledger<span>Drop</span></a><a class="btn dark" href="./index.html">Open the tool</a></div></header>
+<main class="wrap">
+  <h1>Convert PDF invoices to a Xero Bills CSV</h1>
+  <p class="lead">Prepare supplier invoices for Xero in minutes. Load the PDFs, check the parsed values, and download a CSV with the columns Xero needs for bill imports.</p>
+  <div class="cta-row">
+    <a class="btn" href="./index.html">Open LedgerDrop — free to try</a>
+    <a class="btn dark" href="./index.html#pricing">Pro: $19 one-time</a>
+  </div>
+  <section><h2>Designed for review before import</h2><p>Every row shows a confidence indicator and a warning list. If a vendor is missing or the tax does not add up, LedgerDrop marks the row so you can fix it before importing into Xero.</p></section>
+<section><h2>Multi-currency support</h2><p>USD, EUR, GBP, TRY, CAD, and AUD amounts are detected and kept in the row. Decimals written as 1.234,56 are converted correctly, so EU invoices import cleanly.</p></section>
+<section><h2>No cloud, no subscription</h2><p>Unlike monthly OCR services, LedgerDrop runs entirely on your machine and costs a one-time $19 for Pro. Free users can try it with CSV and JSON export first.</p></section>
+  <h2 style="margin:32px 0 12px">Frequently asked questions</h2>
+  <details class="faq"><summary>Does it upload my invoices to a cloud?</summary><p>No. All parsing happens in the browser tab.</p></details>
+<details class="faq"><summary>What does Pro include?</summary><p>Unlimited PDFs per batch, Excel (.xlsx) with a summary tab, QuickBooks CSV, and Xero CSV.</p></details>
+  <p class="note">LedgerDrop runs 100% in your browser. No uploads, no account, no tracking. Other tools: <a href="./pdf-invoice-to-excel.html">PDF invoice to Excel</a> · <a href="./pdf-invoice-to-quickbooks-csv.html">QuickBooks CSV</a> · <a href="./pdf-invoice-to-xero-csv.html">Xero CSV</a> · <a href="./batch-pdf-invoice-converter.html">batch converter</a>.</p>
+</main>
+<footer><div class="wrap">© 2026 LedgerDrop · 100% client-side PDF invoice extractor · <a href="./index.html">Home</a></div></footer>
+</body>
+</html>
